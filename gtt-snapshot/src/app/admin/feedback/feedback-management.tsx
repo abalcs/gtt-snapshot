@@ -56,7 +56,7 @@ export function FeedbackManagement() {
   const [feedback, setFeedback] = useState<FeedbackItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [expandedId, setExpandedId] = useState<string | null>(null);
-  const [statusFilter, setStatusFilter] = useState("all");
+  const [statusFilter, setStatusFilter] = useState("new");
   const [categoryFilter, setCategoryFilter] = useState("all");
 
   // Notes dialog
