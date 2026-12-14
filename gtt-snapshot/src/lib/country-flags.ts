@@ -105,6 +105,7 @@ const countryCodes: Record<string, string> = {
   "Cook Islands": "ck",
   "Fiji": "fj",
   "French Polynesia": "pf",
+  "Samoa": "ws",
 
   // Middle East
   "Israel": "il",

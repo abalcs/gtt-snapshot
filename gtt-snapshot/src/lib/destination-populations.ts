@@ -34,6 +34,7 @@ const POPULATIONS: Record<string, string> = {
   "egypt": "112 million",
   "england": "57.7 million",
   "fiji": "930,000",
+  "samoa": "220,000",
   "france": "66.5 million",
   "french-polynesia": "281,000",
   "galapagos": "around 33,000 on the islands",

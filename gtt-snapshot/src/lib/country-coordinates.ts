@@ -55,6 +55,7 @@ const coordinates: Record<string, DestinationCoordinates> = {
   "new-zealand":       { lat: -41.3, lng: 174.8, zoom: 5 },
   "cook-islands":      { lat: -21.2, lng: -159.8, zoom: 9 },
   "fiji":              { lat: -17.7, lng: 178.1, zoom: 7 },
+  "samoa":             { lat: -13.8, lng: -172.1, zoom: 8 },
   "french-polynesia":  { lat: -17.7, lng: -149.4, zoom: 7 },
 
   // ── CANAL (Central/North/South America) ───────────────
